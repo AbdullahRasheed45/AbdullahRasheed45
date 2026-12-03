@@ -34,7 +34,7 @@ benchmarks rather than just a notebook.
 
 | Repo | Merged pull request(s) |
 |---|---|
-| [huggingface/transformers](https://github.com/huggingface/transformers) (169k⭐) | [#47663](https://github.com/huggingface/transformers/pull/47663) fix: correct text input validation logic in 8 multimodal processors (and → or) |
+| [huggingface/transformers](https://github.com/huggingface/transformers) (170k⭐) | [#47663](https://github.com/huggingface/transformers/pull/47663) fix: correct text input validation logic in 8 multimodal processors (and → or) |
 | [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) (15k⭐) | [#3971](https://github.com/EleutherAI/lm-evaluation-harness/pull/3971) fix: prevent ValueError when batch_size="auto" is passed to neuronx model · [#3970](https://github.com/EleutherAI/lm-evaluation-harness/pull/3970) fix: prevent ValueError when batch_size="auto:N" is passed to API models |
 | [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics) (2.5k⭐) | [#3441](https://github.com/Lightning-AI/torchmetrics/pull/3441) fix(validation): correct argument validation in auroc, logauc, and pesq metrics |
 
